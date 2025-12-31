@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.torydepowersportsrental.torydepowersportsrental",
+      "sha256_cert_fingerprints": [
+        "2F:49:EC:FF:E0:C7:BB:53:59:F6:C4:D8:EB:C3:DE:9E:92:EB:26:DA:00:F4:D4:71:16:BE:94:E1:7E:F0:FC:11"
+      ]
+    }
+  }
+]
